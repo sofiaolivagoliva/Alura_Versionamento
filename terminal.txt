@@ -1,0 +1,10 @@
+#Controle de histórico pelos **commits**
+
+##Alterar nome do ultimo commit
+- git commit --amend -m "Nova mensagem"
+
+##Colocar o id do commit que vai se tornar o último feito", deletando os seguintes à ele (mais recentes)
+- git reset --hard <id do commit>
+
+##Cancelar as alterações feitas em um commit
+- git revert <id do commit>
