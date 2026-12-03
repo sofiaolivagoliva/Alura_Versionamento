@@ -9,6 +9,10 @@
 ##Cancelar as alterações feitas em um commit
 - git revert <id do commit>
 
+
+#Gist
+- Compartilhar trechos de códigos com a ferramenta Gist do GitHub.
+
 #Acréscimos
 
 ##.gitignore
