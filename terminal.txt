@@ -8,3 +8,15 @@
 
 ##Cancelar as alterações feitas em um commit
 - git revert <id do commit>
+
+#Acréscimos
+
+##.gitignore
+"." para manter esse arquivo oculto
+- adição de .txt para incluír todos os arquivos com a extenção em txt
+- escreva o nome do arquivos
+- para esconder arquivos do java, por exemplo pesquise no "gitignore.io", onde é possivel encontrar os textos em markdown para esconder os arquivos de java.
+
+##Não faça as alterações dos salvamentos/commits em commits ja enviados para o repositório (commits remotos), apenas nos locais, ainda não enviados.
+para projetos open source ou em equipe.
+- porque? Por que, caso outras pessoas estejam criando novos commits, um "passado alterado", faz o "presente" deles (novos commits) não valer mais.
